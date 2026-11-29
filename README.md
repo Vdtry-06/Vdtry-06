@@ -24,6 +24,8 @@ I’m **Vdtry-06**, a software developer focused on backend engineering and syst
 ## 🛠️ Technologies & interests
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
@@ -36,7 +38,37 @@ I’m **Vdtry-06**, a software developer focused on backend engineering and syst
 <a href="https://github.com/Vdtry-06/microservice-online-judge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vdtry-06&repo=microservice-online-judge&theme=tokyonight&hide_border=true" alt="Microservice Online Judge repository card" /></a>
 <a href="https://github.com/Vdtry-06/high-availability"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vdtry-06&repo=high-availability&theme=tokyonight&hide_border=true" alt="High Availability repository card" /></a>
 <a href="https://github.com/Vdtry-06/monitoring-alerting"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vdtry-06&repo=monitoring-alerting&theme=tokyonight&hide_border=true" alt="Monitoring and Alerting repository card" /></a>
-<a href="https://github.com/Vdtry-06/clean-architecture-go-ent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vdtry-06&repo=clean-architecture-go-ent&theme=tokyonight&hide_border=true" alt="Clean Architecture Go repository card" /></a>
+<a href="https://github.com/Vdtry-06/ecommerce-mvc"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vdtry-06&repo=ecommerce-mvc&theme=tokyonight&hide_border=true" alt="E-Commerce MVC repository card" /></a>
+
+### E-Commerce checkout flow
+
+The diagram below summarizes the flow verified in the Java/Spring Boot application. The project is a layered Spring Boot application, not a set of independently deployed microservices.
+
+```mermaid
+flowchart TD
+    C[Customer] --> FE[React storefront]
+    FE -->|HTTP REST request| API[Spring Boot API]
+    API --> SEC[Spring Security<br/>JWT and OAuth2]
+    SEC --> CTRL[Controllers]
+    CTRL --> SVC[Services]
+
+    SVC -->|Browse products| DB[(MySQL<br/>products and catalog)]
+    SVC -->|Add, update, read cart| REDIS[(Redis<br/>guest and user carts)]
+    SVC -->|Create checkout order| DB
+
+    SVC --> PAY[Payment service]
+    PAY -->|Create payment URL| VNP[VNPay]
+    VNP -->|Redirect customer| C
+    VNP -->|Payment callback| API
+    API -->|Verify result and update order/payment| PAY
+    PAY -->|Persist order, payment, stock| DB
+    PAY -->|Remove purchased items| REDIS
+    PAY -->|Publish payment confirmation| KAFKA[(Kafka<br/>payment-topic)]
+    KAFKA --> CONSUMER[Kafka consumer]
+    CONSUMER -->|Persist notification| DB
+    CONSUMER -->|Send confirmation email| SMTP[SMTP email]
+    SMTP --> C
+```
 
 ## 📊 GitHub at a glance
 
