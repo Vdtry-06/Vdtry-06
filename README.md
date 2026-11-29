@@ -36,7 +36,7 @@ I’m **Vdtry-06**, a software developer focused on backend engineering and syst
 <a href="https://github.com/Vdtry-06/microservice-online-judge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vdtry-06&repo=microservice-online-judge&theme=tokyonight&hide_border=true" alt="Microservice Online Judge repository card" /></a>
 <a href="https://github.com/Vdtry-06/high-availability"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vdtry-06&repo=high-availability&theme=tokyonight&hide_border=true" alt="High Availability repository card" /></a>
 <a href="https://github.com/Vdtry-06/monitoring-alerting"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vdtry-06&repo=monitoring-alerting&theme=tokyonight&hide_border=true" alt="Monitoring and Alerting repository card" /></a>
-<a href="https://github.com/Vdtry-06/clean-architecture-go-ent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vdtry-06&repo=clean-architecture-go-ent&theme=tokyonight&hide_border=true" alt="Clean Architecture Go repository card" /></a>
+<a href="https://github.com/Vdtry-06/ecommerce-mvc"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vdtry-06&repo=ecommerce-mvc&theme=tokyonight&hide_border=true" alt="Ecommerce MVC Java repository card" /></a>
 
 ## 📊 GitHub at a glance
 
