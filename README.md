@@ -21,16 +21,6 @@ I’m **Vdtry-06**, a software developer focused on backend engineering and syst
 - ⚙️ Practicing **DevOps**, deployment, and monitoring
 - 🌱 Continuously learning through hands-on projects
 
-## 🛠️ Technologies & interests
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Loki](https://img.shields.io/badge/Loki-F5A800?style=flat-square&logo=grafana&logoColor=white)
-
-`Backend Engineering` · `Microservices` · `System Design` · `High Availability` · `Observability` · `Blockchain`
-
 ## 🚀 Featured projects
 
 <a href="https://github.com/Vdtry-06/microservice-online-judge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vdtry-06&repo=microservice-online-judge&theme=tokyonight&hide_border=true" alt="Microservice Online Judge repository card" /></a>
