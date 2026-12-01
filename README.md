@@ -15,11 +15,11 @@ Building backend systems and exploring the infrastructure that makes them reliab
 
 ## 👋 About me
 
-I’m **Vdtry-06**, a software developer focused on backend engineering and system design. I learn by building practical projects—from microservices and high availability to deployment automation.
+I’m **Vdtry-06**, a software developer interested in building practical software that solves real-world problems and helps businesses work more efficiently. Across my projects, I explore backend engineering, system design, infrastructure, and tools that make systems more reliable and easier to operate.
 
-- 🧩 Exploring **microservices**, **clean architecture**, and **distributed systems**
-- ⚙️ Practicing **DevOps**, deployment, and monitoring
-- 🌱 Continuously learning through hands-on projects
+- 🧩 Exploring **backend engineering**, **clean architecture**, and **distributed systems**
+- ⚙️ Building and learning through projects in **automation**, **monitoring**, and **reliable infrastructure**
+- 🌱 Continuously improving by designing and building practical software
 
 ## 🚀 Featured projects
 
